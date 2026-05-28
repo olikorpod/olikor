@@ -5,66 +5,356 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Olikor</title>
   <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      max-width: 720px;
-      margin: 40px auto;
-      padding: 0 20px;
-      color: #222;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
       line-height: 1.7;
+      color: #1a1a2e;
+      background: #f8f9fc;
     }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.2rem; margin-top: 2rem; }
-    p, li { font-size: 1rem; }
+
+    header {
+      background: linear-gradient(135deg, #6c63ff 0%, #4a90d9 100%);
+      color: #fff;
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+
+    header h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.5px; }
+    header p  { margin-top: 8px; opacity: 0.85; font-size: 0.95rem; }
+
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    .meta {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      background: #fff;
+      border: 1px solid #e2e6f0;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin-bottom: 36px;
+      font-size: 0.875rem;
+      color: #555;
+    }
+    .meta span strong { color: #1a1a2e; }
+
+    section {
+      background: #fff;
+      border: 1px solid #e2e6f0;
+      border-radius: 10px;
+      padding: 28px 32px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #6c63ff;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h2 .icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      background: #f0eeff;
+      font-size: 0.9rem;
+      flex-shrink: 0;
+    }
+
+    p { margin-bottom: 12px; color: #333; }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      margin: 10px 0 12px 20px;
+      color: #333;
+    }
+    ul li { margin-bottom: 6px; }
+
+    .highlight {
+      background: #f0fdf4;
+      border-left: 4px solid #22c55e;
+      border-radius: 0 8px 8px 0;
+      padding: 14px 18px;
+      margin: 12px 0;
+      font-size: 0.9375rem;
+      color: #166534;
+    }
+
+    .third-party-grid {
+      display: grid;
+      gap: 14px;
+      margin-top: 8px;
+    }
+
+    .third-party-card {
+      border: 1px solid #e2e6f0;
+      border-radius: 8px;
+      padding: 16px 18px;
+    }
+    .third-party-card h3 {
+      font-size: 0.9375rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #1a1a2e;
+    }
+    .third-party-card p { font-size: 0.875rem; margin-bottom: 6px; }
+    .third-party-card a {
+      font-size: 0.8125rem;
+      color: #6c63ff;
+      text-decoration: none;
+    }
+    .third-party-card a:hover { text-decoration: underline; }
+
+    .contact-box {
+      background: linear-gradient(135deg, #f0eeff 0%, #e8f4ff 100%);
+      border-radius: 8px;
+      padding: 20px 24px;
+      text-align: center;
+    }
+    .contact-box a {
+      color: #6c63ff;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .contact-box a:hover { text-decoration: underline; }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 0.8125rem;
+      color: #888;
+    }
+
+    @media (max-width: 600px) {
+      section { padding: 20px 18px; }
+    }
   </style>
 </head>
 <body>
+
+<header>
   <h1>Privacy Policy</h1>
-  <p><strong>Effective date:</strong> March 11, 2026</p>
+  <p>Olikor Podcast Player</p>
+</header>
 
-  <p>Olikor ("the App") is a free, open-source podcast player for Android.
-  This policy explains what data Olikor does and does not collect.</p>
+<main>
 
-  <h2>Information We Collect</h2>
-  <p>Olikor does <strong>not</strong> collect, transmit, or store any personal
-  information. Specifically:</p>
-  <ul>
-    <li>No account registration or sign-in is required.</li>
-    <li>No analytics or crash-reporting SDKs are included.</li>
-    <li>No advertising SDKs are included.</li>
-    <li>No usage data is sent to any server controlled by the developer.</li>
-  </ul>
+  <div class="meta">
+    <span><strong>App:</strong> Olikor — Podcast Player</span>
+    <span><strong>Effective date:</strong> 2026-06-01</span>
+    <span><strong>Last updated:</strong> 2026-05-28</span>
+  </div>
 
-  <h2>Network Requests</h2>
-  <p>The App makes outbound network requests solely to:</p>
-  <ul>
-    <li>Fetch RSS feed XML from podcast URLs you explicitly add.</li>
-    <li>Stream or download audio files from episode URLs contained in those feeds.</li>
-    <li>Fetch podcast artwork images referenced in feeds.</li>
-  </ul>
-  <p>These requests go directly to the third-party servers hosting the feeds and
-  audio you choose to subscribe to. The developer has no visibility into or
-  control over these requests beyond what you configure in the App.</p>
+  <!-- 1. Overview -->
+  <section>
+    <h2><span class="icon">👋</span> Overview</h2>
+    <p>
+      Olikor is a podcast player app built for Android. This policy explains what information
+      is collected when you use the app, how it is used, and the choices available to you.
+    </p>
+    <div class="highlight">
+      Olikor is designed with privacy in mind. The app does not require an account, does not
+      collect your name or email address, and does not sell any data to third parties.
+    </div>
+  </section>
 
-  <h2>Local Storage</h2>
-  <p>All data — subscribed feeds, episode metadata, downloaded audio files, and
-  playback history — is stored locally on your device and is never uploaded
-  anywhere.</p>
+  <!-- 2. Information collected -->
+  <section>
+    <h2><span class="icon">📋</span> Information We Collect</h2>
 
-  <h2>Third-Party Services</h2>
-  <p>Olikor does not integrate with any third-party services (e.g., analytics,
-  advertising, social login, or payment processors).</p>
+    <p><strong>Information stored locally on your device</strong></p>
+    <p>All of the following is stored only on your device and never transmitted to our servers:</p>
+    <ul>
+      <li>Podcast subscriptions (RSS feed URLs you add)</li>
+      <li>Episodes, playlists, and playback rules you create</li>
+      <li>Listening progress and playback position</li>
+      <li>Bookmarks and listening statistics (episodes completed, hours listened)</li>
+      <li>App settings and preferences</li>
+      <li>Downloaded episode audio files</li>
+    </ul>
 
-  <h2>Children's Privacy</h2>
-  <p>The App is not directed at children under 13. Because no personal data is
-  collected, there is no special risk to children's privacy.</p>
+    <p><strong>Information shared with third-party services</strong></p>
+    <p>
+      Limited technical information may be shared with the third-party services described
+      in the "Third-Party Services" section below, subject to your choices and their
+      respective privacy policies.
+    </p>
 
-  <h2>Changes to This Policy</h2>
-  <p>If this policy changes, the updated version will be published at the same
-  URL with a new effective date.</p>
+    <p><strong>What we do <em>not</em> collect</strong></p>
+    <ul>
+      <li>Your name, email address, or any account credentials</li>
+      <li>Precise device location</li>
+      <li>Contacts or calendar data</li>
+      <li>The content of audio you listen to (we only process feed URLs you provide)</li>
+    </ul>
+  </section>
 
-  <h2>Contact</h2>
-  <p>Questions about this policy can be directed to the project's issue tracker
-  on GitHub.</p>
+  <!-- 3. How we use information -->
+  <section>
+    <h2><span class="icon">⚙️</span> How We Use Information</h2>
+    <ul>
+      <li><strong>Crash reports</strong> — anonymous diagnostic data helps identify and fix bugs.</li>
+      <li><strong>Subscription management</strong> — purchase receipts are verified to unlock Premium features.</li>
+      <li><strong>Advertising</strong> — free-tier users see banner ads served by Google AdMob; ad identifiers may be used to serve relevant ads.</li>
+      <li><strong>App functionality</strong> — all other data stays on-device and is used solely to run the app.</li>
+    </ul>
+  </section>
+
+  <!-- 4. Third-party services -->
+  <section>
+    <h2><span class="icon">🔗</span> Third-Party Services</h2>
+    <p>
+      Olikor integrates with the following third-party services. Each has its own privacy
+      policy governing how they handle data.
+    </p>
+
+    <div class="third-party-grid">
+
+      <div class="third-party-card">
+        <h3>Sentry — Crash Reporting</h3>
+        <p>
+          When crash reporting is enabled (the default), anonymous error reports and
+          diagnostic data are sent to Sentry to help us identify and fix bugs. No personal
+          data, account information, or audio content is included in these reports.
+          You can disable crash reporting at any time in <strong>Settings → Privacy</strong>.
+        </p>
+        <a href="https://sentry.io/privacy/" target="_blank" rel="noopener">sentry.io/privacy</a>
+      </div>
+
+      <div class="third-party-card">
+        <h3>Google AdMob — Advertising (Free Tier)</h3>
+        <p>
+          Free-tier users see a banner advertisement between the media player and the
+          navigation bar. Google AdMob may use an advertising identifier (Android Ad ID)
+          to serve relevant ads. You can reset or opt out of ad personalisation in your
+          device's Google settings. Premium subscribers do not see ads.
+        </p>
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>
+      </div>
+
+      <div class="third-party-card">
+        <h3>RevenueCat — Subscription Management</h3>
+        <p>
+          Olikor Premium subscriptions are processed through Google Play Billing and
+          managed via RevenueCat. RevenueCat receives a pseudonymous customer identifier
+          and purchase receipt data to verify your entitlement. No payment card details
+          are shared with RevenueCat or with us — billing is handled entirely by Google.
+        </p>
+        <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a>
+      </div>
+
+      <div class="third-party-card">
+        <h3>Google Play Billing</h3>
+        <p>
+          In-app purchases and subscriptions are processed by Google Play. Google's
+          handling of payment information is governed by the Google Play Terms of Service
+          and Google's Privacy Policy.
+        </p>
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>
+      </div>
+
+      <div class="third-party-card">
+        <h3>Podcast RSS Feeds</h3>
+        <p>
+          When you subscribe to a podcast, the app fetches its RSS feed from the podcast's
+          server. Your IP address is visible to those servers in the same way as visiting
+          any website. We have no control over third-party podcast servers.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 5. Data retention & deletion -->
+  <section>
+    <h2><span class="icon">🗑️</span> Data Retention &amp; Deletion</h2>
+    <p>
+      All local data (podcasts, playlists, statistics, settings) is stored in a database
+      on your device. You can delete all app data at any time by uninstalling the app
+      or clearing app data from your device's App Settings.
+    </p>
+    <p>
+      Crash reports sent to Sentry are retained according to Sentry's data retention policy
+      (typically 90 days). Subscription records managed by RevenueCat are retained as
+      required to process refunds and verify entitlements.
+    </p>
+  </section>
+
+  <!-- 6. Your choices -->
+  <section>
+    <h2><span class="icon">✅</span> Your Choices</h2>
+    <ul>
+      <li>
+        <strong>Crash reporting:</strong> Disable at any time in
+        <em>Settings → Privacy → Send Crash Reports</em>.
+      </li>
+      <li>
+        <strong>Ad personalisation:</strong> Opt out via
+        <em>Google Settings → Ads → Opt out of Ads Personalisation</em> on your device.
+      </li>
+      <li>
+        <strong>Subscriptions:</strong> Manage or cancel via the Google Play subscription
+        management screen.
+      </li>
+      <li>
+        <strong>Local data:</strong> Export your data at any time via
+        <em>Settings → Import / Export</em>. Delete all data by clearing app data or
+        uninstalling.
+      </li>
+    </ul>
+  </section>
+
+  <!-- 7. Children's privacy -->
+  <section>
+    <h2><span class="icon">🧒</span> Children's Privacy</h2>
+    <p>
+      Olikor is not directed at children under the age of 13. We do not knowingly
+      collect personal information from children under 13. If you believe a child has
+      provided personal information through the app, please contact us so we can
+      take appropriate action.
+    </p>
+  </section>
+
+  <!-- 8. Changes -->
+  <section>
+    <h2><span class="icon">📝</span> Changes to This Policy</h2>
+    <p>
+      We may update this privacy policy as the app evolves (for example, when new
+      third-party services are added). The updated policy will be posted at this URL
+      with a revised "Last updated" date. Continued use of the app after changes
+      constitutes acceptance of the updated policy.
+    </p>
+  </section>
+
+  <!-- 9. Contact -->
+  <section>
+    <h2><span class="icon">📬</span> Contact</h2>
+    <div class="contact-box">
+      <p>Questions about this privacy policy or your data?</p>
+      <p style="margin-top: 8px;">
+        Email us at <a href="mailto:olikorpod@gmail.com">olikorpod@gmail.com</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2026 Olikor. All rights reserved.
+</footer>
+
 </body>
 </html>
